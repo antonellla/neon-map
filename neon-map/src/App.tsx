@@ -21,7 +21,7 @@ import {
 import Pin from './components/pin/pin';
 import PaneTheme from './theme'
 
-import LOCATIONS from '../../.data/locations_los-angeles.json';
+import LOCATIONS from '../../.data/california/los-angeles-county.json';
 
 interface LocationDetail {
   name: string;
