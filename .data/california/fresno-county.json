@@ -1,0 +1,5 @@
+[
+    { "name": "Tower Theatre for the Performing Arts",  "location": "Fresno", "latitude": 36.75780456046607, "longitude": -119.80119991081388, "address": "815 E Olive Ave", "city": "Fresno", "state": "CA", "zip": "93728", "illuminated": true, "thumb": "", "images": [""], "url": "" },
+    { "name": "International Furniture",  "location": "Fresno", "latitude": 36.75777198232772, "longitude": -119.80314578261043, "address": "715 E Olive Ave", "city": "Fresno", "state": "CA", "zip": "93728", "illuminated": true, "thumb": "", "images": [""], "url": "" },
+    { "name": "7-Up Sign",  "location": "Fresno", "latitude": 36.75773228871614, "longitude": -119.80363517058318, "address": "639 E Olive Ave", "city": "Fresno", "state": "CA", "zip": "93728", "illuminated": true, "thumb": "", "images": [""], "url": "" }
+]
