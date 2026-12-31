@@ -3,5 +3,6 @@
     { "name": "Thunderbird Lodge", "location": "Redding", "latitude": 40.58606293042979, "longitude": -122.3904919314949, "address": "1350 Pine St", "city": "Redding", "state": "CA", "zip": "96001", "thumb": "", "images": [""], "url": "" },
     { "name": "Stardust Motel", "location": "Redding", "latitude": 40.58758047452056, "longitude": -122.3921137064893, "address": "1200 Pine St", "city": "Redding", "state": "CA", "zip": "96001", "thumb": "", "images": [""], "url": "" },
     { "name": "Americana Modern Hotel", "location": "Redding", "latitude": 40.58703661929634, "longitude": -122.39187498990363, "address": "1241 Market St", "city": "Redding", "state": "CA", "zip": "96001", "thumb": "", "images": [""], "url": "" },
-    { "name": "Gerlinger Steel & Supply Co", "location": "Redding", "latitude": 40.58080772872167, "longitude": -122.39153343292035, "address": "1527 Sacramento St", "city": "Redding", "state": "CA", "zip": "96001", "thumb": "", "images": [""], "url": "" }
+    { "name": "Gerlinger Steel & Supply Co", "location": "Redding", "latitude": 40.58080772872167, "longitude": -122.39153343292035, "address": "1527 Sacramento St", "city": "Redding", "state": "CA", "zip": "96001", "thumb": "", "images": [""], "url": "" },
+    { "name": "Klub Klondike", "location": "Lakehead", "latitude": 40.90615408512512, "longitude": -122.38317849933036, "address": "21375 Main St", "city": "Lakehead", "state": "CA", "zip": "96051", "thumb": "", "images": [""], "url": "" }
 ]

@@ -1,0 +1,4 @@
+[
+    { "name": "Lava Lanes of Medford", "location": "Medford", "latitude": 42.35927588632407, "longitude": -122.86047518754197, "address": "2980 Crater Lake Hwy", "city": "Medford", "state": "OR", "zip": "97504", "illuminated": false,  "thumb": "", "images": [""], "url": "" },
+    { "name": "Omar's", "location": "Ashland", "latitude": 42.18508588631485, "longitude": -122.69144751911453, "address": "1380 Siskiyou Blvd", "city": "Ashland", "state": "OR", "zip": "97520", "illuminated": false,  "thumb": "", "images": [""], "url": "" }
+]

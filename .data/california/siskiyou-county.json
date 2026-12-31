@@ -1,3 +1,4 @@
 [
-    { "name": "Hi-Lo Motel & RV Park", "location": "Weed", "latitude": 41.42088558127513, "longitude": -122.38402724623741, "address": "88 S Weed Blvd", "city": "Weed", "state": "CA", "zip": "96094", "thumb": "", "images": [""], "url": "" }
+    { "name": "Hi-Lo Motel & RV Park", "location": "Weed", "latitude": 41.42088558127513, "longitude": -122.38402724623741, "address": "88 S Weed Blvd", "city": "Weed", "state": "CA", "zip": "96094", "thumb": "", "images": [""], "url": "" },
+    { "name": "Shamrock Dinners sign", "location": "Weed", "latitude": 41.66354427819889, "longitude": -122.60144251871029, "address": "5826 Shamrock Rd", "city": "Yreka", "state": "CA", "zip": "96097", "illuminated": false,  "thumb": "", "images": [""], "url": "" }
 ]
